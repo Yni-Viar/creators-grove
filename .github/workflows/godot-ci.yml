@@ -111,7 +111,7 @@ jobs:
           mkdir -v -p build/linux-arm64
           EXPORT_DIR="$(readlink -f build)"
           cd $PROJECT_PATH
-          godot --headless --verbose --export-release "Linux arm64" "$EXPORT_DIR/linux-arm64/$EXPORT_NAME.x86_64"
+          godot --headless --verbose --export-release "Linux arm64" "$EXPORT_DIR/linux-arm64/$EXPORT_NAME.arm64"
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
         with:
