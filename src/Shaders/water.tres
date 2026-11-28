@@ -2,23 +2,25 @@
 
 [ext_resource type="Shader" uid="uid://bu3dwutrifajr" path="res://Shaders/WaterShader/water_shader.gdshader" id="1_7js7j"]
 
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_qmysv"]
-
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_x0gog"]
-noise = SubResource("FastNoiseLite_qmysv")
-
-[sub_resource type="FastNoiseLite" id="FastNoiseLite_famow"]
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_36xih"]
 seed = 1
 
-[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7js7j"]
-noise = SubResource("FastNoiseLite_famow")
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_o4raw"]
+noise = SubResource("FastNoiseLite_36xih")
+seamless = true
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_nv23g"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_gnpw8"]
+noise = SubResource("FastNoiseLite_nv23g")
+seamless = true
 
 [resource]
 render_priority = 0
 shader = ExtResource("1_7js7j")
-shader_parameter/water_color = Color(0, 0, 0, 1)
-shader_parameter/water_noise_1 = SubResource("NoiseTexture2D_x0gog")
-shader_parameter/water_noise_2 = SubResource("NoiseTexture2D_7js7j")
+shader_parameter/water_color = Color(0.19168857, 0.33952263, 0.4680165, 1)
+shader_parameter/water_noise_1 = SubResource("NoiseTexture2D_o4raw")
+shader_parameter/water_noise_2 = SubResource("NoiseTexture2D_gnpw8")
 shader_parameter/depth_distance = 0.5
 shader_parameter/water_color_ratio = 0.5
 shader_parameter/beers_law = 3.0
