@@ -1,5 +1,10 @@
 # Creator's Grove changelog
 
+## v1.0.6 (2026.11.30)
+
+- Added 2 own deer skins + 1 commissioned.
+- Relicense the project (only as a whole game, the code is still MIT License) under GPLv3
+
 ## v1.0.5 (2026.11.29)
 
 - \[Feedback\] Added background music

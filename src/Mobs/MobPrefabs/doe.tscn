@@ -4,30 +4,42 @@
 [ext_resource type="Script" uid="uid://djpr3f4mbamu2" path="res://Mobs/MobScripts/DeerScript.gd" id="1_ptynv"]
 [ext_resource type="Texture2D" uid="uid://coq5cwdwae15o" path="res://Assets/ThirdPartyAssets/Doe_CCBY/Material_norm.png" id="2_d4gah"]
 [ext_resource type="Texture2D" uid="uid://bs7w5pn86fqjt" path="res://Assets/ThirdPartyAssets/Doe_CCBY/Material_005_diffuse.png" id="2_e28vt"]
-[ext_resource type="Texture2D" uid="uid://mf07n0mg6gh7" path="res://Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/VixieXX_deer_Object_8_base.png" id="3_5g7b7"]
+[ext_resource type="Texture2D" uid="uid://mf07n0mg6gh7" path="res://Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/rgb/VixieXX_deer_Object_8_base.png" id="3_5g7b7"]
 [ext_resource type="Texture2D" uid="uid://cc6slal1aa6d" path="res://Assets/ThirdPartyAssets/Doe_CCBY/Material_006_diffuse.png" id="3_d1ag7"]
 [ext_resource type="Texture2D" uid="uid://bd4pstd1shclc" path="res://Assets/OriginalAssets/Outfits/YniViar_creation_Sylvia_idea/Goth_doe_Object_9_base.png" id="3_jfl2l"]
 [ext_resource type="Texture2D" uid="uid://c2mqj3rryhktr" path="res://Assets/ThirdPartyAssets/Doe_CCBY/Material_005_norm.png" id="4_5g7b7"]
 [ext_resource type="AnimationLibrary" uid="uid://chauwca6tfmle" path="res://Mobs/MobPrefabs/doe.res" id="4_e28vt"]
-[ext_resource type="Texture2D" uid="uid://bfb2bfq4ux414" path="res://Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/VixieXX_deer_Object_9_base.png" id="6_lf6sb"]
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ptynv"]
-albedo_color = Color(0, 0, 0, 1)
-normal_enabled = true
-normal_texture = ExtResource("2_d4gah")
+[ext_resource type="Texture2D" uid="uid://c45oljnvviivh" path="res://Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/aqua/vixiexx_aqua_Object_8_base.png" id="4_lf6sb"]
+[ext_resource type="Texture2D" uid="uid://bfb2bfq4ux414" path="res://Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/rgb/VixieXX_deer_Object_9_base.png" id="6_lf6sb"]
+[ext_resource type="Texture2D" uid="uid://cqfx6gqiwhjow" path="res://Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/aqua/vixiexx_aqua_Object_9_base.png" id="8_0j5fi"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mkjxn"]
 albedo_texture = ExtResource("3_5g7b7")
 normal_enabled = true
 normal_texture = ExtResource("2_d4gah")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ptynv"]
+albedo_color = Color(0, 0, 0, 1)
+normal_enabled = true
+normal_texture = ExtResource("2_d4gah")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xp74m"]
+albedo_texture = ExtResource("4_lf6sb")
+normal_enabled = true
+normal_texture = ExtResource("2_d4gah")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p7kv0"]
+albedo_texture = ExtResource("6_lf6sb")
+normal_enabled = true
+normal_texture = ExtResource("4_5g7b7")
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_547fr"]
 albedo_texture = ExtResource("3_jfl2l")
 normal_enabled = true
 normal_texture = ExtResource("4_5g7b7")
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p7kv0"]
-albedo_texture = ExtResource("6_lf6sb")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nxdxh"]
+albedo_texture = ExtResource("8_0j5fi")
 normal_enabled = true
 normal_texture = ExtResource("4_5g7b7")
 
@@ -234,11 +246,13 @@ blend_shape_mode = 0
 script = ExtResource("1_ptynv")
 custom_body_materials = Dictionary[String, Material]({
 "freaky_rgb": SubResource("StandardMaterial3D_mkjxn"),
-"goth": SubResource("StandardMaterial3D_ptynv")
+"goth": SubResource("StandardMaterial3D_ptynv"),
+"vixiexx": SubResource("StandardMaterial3D_xp74m")
 })
 custom_head_materials = Dictionary[String, Material]({
 "freaky_rgb": SubResource("StandardMaterial3D_p7kv0"),
-"goth": SubResource("StandardMaterial3D_547fr")
+"goth": SubResource("StandardMaterial3D_547fr"),
+"vixiexx": SubResource("StandardMaterial3D_nxdxh")
 })
 body_path = NodePath("Object_5/Skeleton3D/Object_8")
 head_path = NodePath("Object_5/Skeleton3D/Object_9")

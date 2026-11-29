@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://mf07n0mg6gh7"
-path.s3tc="res://.godot/imported/VixieXX_deer_Object_8_base.png-eed02de126b8705a11cb899d56019060.s3tc.ctex"
-path.etc2="res://.godot/imported/VixieXX_deer_Object_8_base.png-eed02de126b8705a11cb899d56019060.etc2.ctex"
+path.s3tc="res://.godot/imported/VixieXX_deer_Object_8_base.png-f1f2fde200af252f7e1688a97db98385.s3tc.ctex"
+path.etc2="res://.godot/imported/VixieXX_deer_Object_8_base.png-f1f2fde200af252f7e1688a97db98385.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/VixieXX_deer_Object_8_base.png"
-dest_files=["res://.godot/imported/VixieXX_deer_Object_8_base.png-eed02de126b8705a11cb899d56019060.s3tc.ctex", "res://.godot/imported/VixieXX_deer_Object_8_base.png-eed02de126b8705a11cb899d56019060.etc2.ctex"]
+source_file="res://Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/rgb/VixieXX_deer_Object_8_base.png"
+dest_files=["res://.godot/imported/VixieXX_deer_Object_8_base.png-f1f2fde200af252f7e1688a97db98385.s3tc.ctex", "res://.godot/imported/VixieXX_deer_Object_8_base.png-f1f2fde200af252f7e1688a97db98385.etc2.ctex"]
 
 [params]
 

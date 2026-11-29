@@ -6,11 +6,15 @@
 [ext_resource type="Texture2D" uid="uid://bhpqbth4tjyd8" path="res://Assets/ThirdPartyAssets/Deer_CCBY/Chifre_normal.png" id="2_khs61"]
 [ext_resource type="Texture2D" uid="uid://cvhos8mc7jybp" path="res://Assets/OriginalAssets/Outfits/YniViar/YniDeer_Object_8_base.png" id="2_qctgy"]
 [ext_resource type="Texture2D" uid="uid://cmy7qse8diat1" path="res://Assets/ThirdPartyAssets/Deer_CCBY/Head_diffuse.png" id="3_2i4ft"]
+[ext_resource type="Texture2D" uid="uid://blux7l5jfldv5" path="res://Assets/OriginalAssets/Outfits/YniViar/TreeLook_Object_10_base.png" id="4_ay2p4"]
 [ext_resource type="Texture2D" uid="uid://d2lkwyocnm4dk" path="res://Assets/ThirdPartyAssets/Deer_CCBY/Head_normal.png" id="4_y0a80"]
 [ext_resource type="Texture2D" uid="uid://bjbo057kkuovk" path="res://Assets/ThirdPartyAssets/Deer_CCBY/material_diffuse.png" id="5_qctgy"]
+[ext_resource type="Texture2D" uid="uid://b22ehrmqwa4mf" path="res://Assets/OriginalAssets/Outfits/YniViar/HiTek_Object_10_base.png" id="5_vqqr6"]
 [ext_resource type="Texture2D" uid="uid://dor4kp75k34vj" path="res://Assets/ThirdPartyAssets/Deer_CCBY/Body_diffuse.png" id="6_e5mf8"]
 [ext_resource type="Texture2D" uid="uid://c0r2ox5hbqhcs" path="res://Assets/ThirdPartyAssets/Deer_CCBY/Body_normal.png" id="7_lcgky"]
 [ext_resource type="AnimationLibrary" uid="uid://dih8axomidqtc" path="res://Mobs/MobPrefabs/elk.res" id="8_khs61"]
+[ext_resource type="Texture2D" uid="uid://bto0sfim26rgl" path="res://Assets/OriginalAssets/Outfits/YniViar/TreeLook_Object_8_base.png" id="8_rgp3i"]
+[ext_resource type="Texture2D" uid="uid://cmtadhc70bjgg" path="res://Assets/OriginalAssets/Outfits/YniViar/HiTek_Object_8_base.png" id="9_7yd18"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wxwew"]
 albedo_texture = ExtResource("2_e5mf8")
@@ -19,10 +23,30 @@ emission_texture = ExtResource("2_e5mf8")
 normal_enabled = true
 normal_texture = ExtResource("7_lcgky")
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ypyx3"]
+albedo_texture = ExtResource("4_ay2p4")
+normal_enabled = true
+normal_texture = ExtResource("7_lcgky")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u0epp"]
+albedo_texture = ExtResource("5_vqqr6")
+normal_enabled = true
+normal_texture = ExtResource("7_lcgky")
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lf6sb"]
 albedo_texture = ExtResource("2_qctgy")
 emission_enabled = true
 emission_texture = ExtResource("2_qctgy")
+normal_enabled = true
+normal_texture = ExtResource("4_y0a80")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xxqfj"]
+albedo_texture = ExtResource("8_rgp3i")
+normal_enabled = true
+normal_texture = ExtResource("4_y0a80")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qj8hs"]
+albedo_texture = ExtResource("9_7yd18")
 normal_enabled = true
 normal_texture = ExtResource("4_y0a80")
 
@@ -275,9 +299,13 @@ blend_shape_mode = 0
 [node name="Deer" type="Node3D" unique_id=2074462840 node_paths=PackedStringArray("animation_player")]
 script = ExtResource("1_y0a80")
 custom_body_materials = Dictionary[String, Material]({
+"hi-tech": SubResource("StandardMaterial3D_u0epp"),
+"tree": SubResource("StandardMaterial3D_ypyx3"),
 "yniviar": SubResource("StandardMaterial3D_wxwew")
 })
 custom_head_materials = Dictionary[String, Material]({
+"hi-tech": SubResource("StandardMaterial3D_qj8hs"),
+"tree": SubResource("StandardMaterial3D_xxqfj"),
 "yniviar": SubResource("StandardMaterial3D_lf6sb")
 })
 body_path = NodePath("Object_5/Skeleton3D/Object_10")

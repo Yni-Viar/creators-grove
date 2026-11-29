@@ -30,28 +30,53 @@ Creator's Grove - a cozy game to watch at your creation, your art...
 
 ## License
 
-- MIT License (for own code) and CC-BY 4.0 (for own assets), through there are third-party components listed below:
+Made by Yni Viar
+Licensed under:
+- GPLv3 as a whole game
+- MIT License as the code
+- CC-BY 4.0 for most assets, not listed here.
+
 ---
+
+Fish doe skin (contents inside ./src/Assets/OriginalAssets/Outfits/YniViar_creation_Vixiexx_idea/aqua/) is a derivative work (and a commission)
+upon Vixie/xx art.
+(c) Yni Viar, Vixie/xx
+Licensed under CC-BY-SA 4.0
+
+---
+
 Third-party components
+
 ---
+
 Godot Engine
-By Godot Engine contributors
+(c) Godot Engine contributors
 Licensed under MIT License
+
 ---
+
 Camera Gimbal
-By kidscancode
+(c) kidscancode
 Licensed under MIT License
+
 ---
+
 Parts of an island generation
-By GDQuest
+(c) GDQuest
 Licensed under MIT License
+
 ---
+
 Foliage shader
-By Godot Docs contributors
+(c) Godot Docs contributors
 Licensed under CC-BY 3.0
+
 ---
+
 Elk and doe 3D models
-By WildMesh 3D
+(c) WildMesh 3D
 (https://sketchfab.com/WildMesh_3D)
 Licensed under CC-BY-4.0
 Elk model was modified by Yni.
+
+---

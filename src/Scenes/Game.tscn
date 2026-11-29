@@ -240,28 +240,33 @@ Press V to start rain
 Press Right Mouse Button to rotate or call creatures to the mouse cursor point.
 ---
 Made by Yni Viar
-Licensed under MIT License
+Licensed under MIT License or GPLv3 as a whole game
+---
+Fish doe skin is a derivative work (and a commission)
+upon Vixie/xx art.
+(c) Yni Viar, Vixie/xx
+Licensed under CC-BY-SA 4.0
 ---
 Third-party components
 ---
 Godot Engine
-By Godot Engine contributors
+(c) Godot Engine contributors
 Licensed under MIT License
 ---
 Camera Gimbal
-By kidscancode
+(c) kidscancode
 Licensed under MIT License
 ---
 Parts of an island generation
-By GDQuest
+(c) GDQuest
 Licensed under MIT License
 ---
 Foliage shader
-By Godot Docs contributors
+(c) Godot Docs contributors
 Licensed under CC-BY 3.0
 ---
 Elk and doe 3D models
-By WildMesh 3D
+(c) WildMesh 3D
 (https://sketchfab.com/WildMesh_3D)
 Licensed under CC-BY-4.0
 Elk model was modified by Yni.
