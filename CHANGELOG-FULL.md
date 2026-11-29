@@ -1,5 +1,12 @@
 # Creator's Grove changelog
 
+## v1.0.5 (2026.11.29)
+
+- \[Feedback\] Added background music
+- Make outfit system working + add 3 different skins to deer.
+- \[Web\] \[Android\] Make the default background blue.
+- Fixed sun not reverting value after rain.
+
 ## v1.0.4 (2026.11.27)
 
 - Web platform can use left key too for moving camera and attracting deer!

@@ -1,5 +1,7 @@
 extends Node3D
 
+enum Weather {SUNNY, RAINING}
+
 var is_raining: bool = false
 var current_mouse_position: Vector2 = Vector2.ZERO
 var is_window_dragging: bool = false:
@@ -47,18 +49,35 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("rain") && OS.get_name() != "Web":
 		if !is_raining:
 			rain_weather()
+	if DisplayServer.window_is_focused():
+		if !$AudioStreamPlayer.playing:
+			$AudioStreamPlayer.play()
+	elif $AudioStreamPlayer.playing:
+		$AudioStreamPlayer.stop()
 
 
 func rain_weather() -> void:
 	is_raining = true
-	var tween: Tween = create_tween()
-	tween.tween_property($DirectionalLight3D, "light_color", Color(0.625, 0.625, 0.625), 1.0)
-	$Rain.show()
-	await get_tree().create_timer(90.0).timeout
-	$Rain.hide()
-	tween.tween_property($DirectionalLight3D, "light_color", Color(0.973, 0.973, 0.918, 1.0), 1.0)
+	$AnimationPlayer.play("rain")
+	await $AnimationPlayer.animation_finished
 	is_raining = false
 
+func change_stream(state: Weather) -> void:
+	match state:
+		Weather.SUNNY:
+			var tween: Tween = create_tween()
+			tween.tween_property($AudioStreamPlayer, "volume_db", -64.0, 2.0)
+			await tween.finished
+			$AudioStreamPlayer.stream = load("res://Sounds/Ambient/159583__jonasrocha__amazon-forest.ogg")
+			tween = create_tween()
+			tween.tween_property($AudioStreamPlayer, "volume_db", -20.0, 2.0)
+		Weather.RAINING:
+			var tween: Tween = create_tween()
+			tween.tween_property($AudioStreamPlayer, "volume_db", -48.0, 1.0)
+			await tween.finished
+			$AudioStreamPlayer.stream = load("res://Sounds/Ambient/430765__joedeshon__long_easy_rain_08_cc0.ogg")
+			tween = create_tween()
+			tween.tween_property($AudioStreamPlayer, "volume_db", 0.0, 1.0)
 
 func _on_close_pressed() -> void:
 	if OS.get_name() != "Web":

@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://dg1t582utkm5b" path="res://UI/Godot/Reload.svg" id="12_3cx6b"]
 [ext_resource type="Texture2D" uid="uid://di6t0l7rpmry4" path="res://UI/Godot/Sky.svg" id="13_3cx6b"]
 [ext_resource type="Texture2D" uid="uid://bqgl7ppqxasy2" path="res://UI/Godot/Info.svg" id="14_wxwew"]
+[ext_resource type="AudioStream" uid="uid://f2vhulsep5f6" path="res://Sounds/Ambient/430765__joedeshon__long_easy_rain_08_cc0.ogg" id="15_acvyw"]
 
 [sub_resource type="NavigationMesh" id="NavigationMesh_xmmsp"]
 geometry_parsed_geometry_type = 1
@@ -21,6 +22,119 @@ geometry_parsed_geometry_type = 1
 [sub_resource type="Environment" id="Environment_ntbkr"]
 ambient_light_source = 2
 ambient_light_color = Color(0.41215247, 0.41215247, 0.41215247, 1)
+
+[sub_resource type="Animation" id="Animation_alh3a"]
+length = 0.001
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("DirectionalLight3D:light_color:r")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.973, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("DirectionalLight3D:light_color:g")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.973, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("DirectionalLight3D:light_color:b")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0),
+"points": PackedFloat32Array(0.918, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0)
+}
+
+[sub_resource type="Animation" id="Animation_4q8tf"]
+resource_name = "rain"
+length = 90.0
+tracks/0/type = "bezier"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("DirectionalLight3D:light_color:r")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0),
+"points": PackedFloat32Array(0.973, -0.25, 0, 0.25, 0, 0.625, -0.16111112, 0.16216667, 0, 0, 0.625, -0.16111112, 0.16216667, 0, 0, 0.973, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1, 87, 89)
+}
+tracks/1/type = "bezier"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("DirectionalLight3D:light_color:g")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"handle_modes": PackedInt32Array(0, 0, 0, 0),
+"points": PackedFloat32Array(0.973, -0.25, 0, 0.25, 0, 0.625, -0.16666667, 0.16216667, 0, 0, 0.625, -0.16666667, 0.16216667, 0, 0, 0.973, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1, 87, 89)
+}
+tracks/2/type = "bezier"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("DirectionalLight3D:light_color:b")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"handle_modes": PackedInt32Array(0, 2, 0, 0),
+"points": PackedFloat32Array(0.918, -0.25, 0, 0.25, 0, 0.625, -0.16666667, 0.153, 0, 0, 0.625, -0.16666667, 0.153, 0, 0, 0.918, -0.25, 0, 0.25, 0),
+"times": PackedFloat32Array(0, 1, 87, 89)
+}
+tracks/3/type = "method"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Rain")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(1.1, 87),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [],
+"method": &"show"
+}, {
+"args": [],
+"method": &"hide"
+}]
+}
+tracks/4/type = "method"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(1.0666667, 87),
+"transitions": PackedFloat32Array(1, 1),
+"values": [{
+"args": [1],
+"method": &"change_stream"
+}, {
+"args": [0],
+"method": &"change_stream"
+}]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_x3xnh"]
+_data = {
+&"RESET": SubResource("Animation_alh3a"),
+&"rain": SubResource("Animation_4q8tf")
+}
 
 [node name="Game" type="Node3D" unique_id=2011554502]
 script = ExtResource("1_fgofq")
@@ -41,7 +155,7 @@ environment = SubResource("Environment_ntbkr")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2124451203]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 6.0361013, 0)
-light_color = Color(0.972549, 0.972549, 0.91764706, 1)
+light_color = Color(0.973, 0.973, 0.918, 1)
 
 [node name="Rain" parent="." unique_id=857676002 instance=ExtResource("7_2irst")]
 visible = false
@@ -154,6 +268,13 @@ Elk model was modified by Yni.
 ---
 "
 horizontal_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=148871875]
+stream = ExtResource("15_acvyw")
+volume_db = -20.0
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1639092653]
+libraries/ = SubResource("AnimationLibrary_x3xnh")
 
 [connection signal="pressed" from="UI/HBoxContainer/CameraToggle" to="." method="_on_camera_toggle_pressed"]
 [connection signal="pressed" from="UI/HBoxContainer/Regenerate" to="." method="_on_regenerate_pressed"]

@@ -8,7 +8,7 @@ size = Vector2(0.06, 4)
 
 [node name="Rain" type="CPUParticles3D" unique_id=1014249296]
 visibility_range_end = 512.0
-amount = 1024
+amount = 1536
 lifetime = 2.0
 speed_scale = 2.0
 fixed_fps = 30
@@ -16,5 +16,5 @@ visibility_aabb = AABB(-4, -4, -4, 8, 8, 8)
 mesh = SubResource("QuadMesh_fnodd")
 emission_shape = 3
 emission_box_extents = Vector3(256, 128, 256)
-linear_accel_min = 2.0399978
-linear_accel_max = 75.0
+linear_accel_min = 50.0
+linear_accel_max = 100.0
