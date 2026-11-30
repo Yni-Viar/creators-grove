@@ -1,5 +1,9 @@
 # Creator's Grove changelog
 
+## v1.0.7 (2026.11.30)
+
+- Optimize textures
+
 ## v1.0.6 (2026.11.30)
 
 - Added 2 own deer skins + 1 commissioned.
