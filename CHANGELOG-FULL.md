@@ -4,6 +4,7 @@
 
 - Remove the creepy statue - this is a peaceful game.
 - Deploy the game to GitHub Pages.
+- Rain is now available on Web!
 
 ## v1.0.7 (2026.11.30)
 

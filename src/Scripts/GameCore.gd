@@ -20,7 +20,7 @@ func _ready() -> void:
 		else:
 			$UI/HBoxContainer/Close.hide()
 			$UI/HBoxContainer/Regenerate.hide()
-			$UI/HBoxContainer/ToggleRain.hide()
+			#$UI/HBoxContainer/ToggleRain.hide()
 		var event: InputEventMouseButton = InputEventMouseButton.new()
 		event.button_index = MOUSE_BUTTON_LEFT
 		InputMap.action_add_event("look", event)
@@ -46,7 +46,7 @@ func _physics_process(delta: float) -> void:
 	if Input.is_action_just_pressed("regenerate") && OS.get_name() != "Web":
 		$TerrainGenerator.clear()
 		$TerrainGenerator.generate(true)
-	if Input.is_action_just_pressed("rain") && OS.get_name() != "Web":
+	if Input.is_action_just_pressed("rain"):
 		if !is_raining:
 			rain_weather()
 	if DisplayServer.window_is_focused():
@@ -98,10 +98,9 @@ func _on_camera_toggle_pressed() -> void:
 
 
 func _on_toggle_rain_pressed() -> void:
-	if OS.get_name() != "Web":
-		Input.action_press("rain")
-		await get_tree().process_frame
-		Input.action_release("rain")
+	Input.action_press("rain")
+	await get_tree().process_frame
+	Input.action_release("rain")
 
 
 func _on_info_pressed() -> void:
