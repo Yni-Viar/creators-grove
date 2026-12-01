@@ -5,7 +5,8 @@ on:
       "v*"
 
 # NOTE: If your `project.godot` is at the repository root, set `PROJECT_PATH` below to ".".
-
+permissions:
+  contents: write
 # Parts used from Git-Xet project and is licensed under Apache License 2.0
 
 env:
