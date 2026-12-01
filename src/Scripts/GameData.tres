@@ -10,7 +10,6 @@
 [ext_resource type="PackedScene" uid="uid://dqrhg8liw80ig" path="res://Assets/OriginalAssets/D.tscn" id="7_i05tr"]
 [ext_resource type="PackedScene" uid="uid://cbgh1wdoh7cuq" path="res://Assets/OriginalAssets/L.tscn" id="8_jkp0s"]
 [ext_resource type="PackedScene" uid="uid://udcqkgkhcvvm" path="res://Assets/OriginalAssets/R.tscn" id="9_dadxa"]
-[ext_resource type="PackedScene" uid="uid://2mdlb3dft307" path="res://Assets/OriginalAssets/T.tscn" id="10_kx7v6"]
 [ext_resource type="ArrayMesh" uid="uid://deta354w3u123" path="res://Assets/OriginalAssets/Trees/SingleMesh/ash1.mesh" id="11_xmmsp"]
 [ext_resource type="ArrayMesh" uid="uid://cd75fnhuotodl" path="res://Assets/OriginalAssets/Trees/SingleMesh/ash2.mesh" id="12_vmicw"]
 [ext_resource type="ArrayMesh" uid="uid://dui4niurc3ncc" path="res://Assets/OriginalAssets/Trees/SingleMesh/ash3.mesh" id="13_aprid"]
@@ -27,7 +26,7 @@
 [resource]
 script = ExtResource("2_54r4h")
 mobs = Array[ExtResource("1_8m1c1")]([ExtResource("2_b1os5"), ExtResource("3_vmicw")])
-sculptures = Array[PackedScene]([ExtResource("4_uugfd"), ExtResource("5_iap3v"), ExtResource("6_jdm60"), ExtResource("8_jkp0s"), ExtResource("9_dadxa"), ExtResource("10_kx7v6")])
+sculptures = Array[PackedScene]([ExtResource("4_uugfd"), ExtResource("5_iap3v"), ExtResource("6_jdm60"), ExtResource("8_jkp0s"), ExtResource("9_dadxa")])
 trees = Array[ArrayMesh]([ExtResource("11_xmmsp"), ExtResource("12_vmicw"), ExtResource("13_aprid"), ExtResource("14_8ripc"), ExtResource("15_iih77"), ExtResource("16_eeiuh"), ExtResource("17_ei16j"), ExtResource("18_irqn6"), ExtResource("19_e8wrs"), ExtResource("20_e586r"), ExtResource("21_16n40"), ExtResource("22_n1v5e")])
 underwater_sculptures = Array[PackedScene]([ExtResource("7_i05tr")])
 metadata/_custom_type_script = "uid://cnj811g4qwcss"
