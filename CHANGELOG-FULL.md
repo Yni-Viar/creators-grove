@@ -3,6 +3,7 @@
 ## v1.0.8 (2026.12.01)
 
 - Remove the creepy statue - this is a peaceful game.
+- Deploy the game to GitHub Pages.
 
 ## v1.0.7 (2026.11.30)
 
