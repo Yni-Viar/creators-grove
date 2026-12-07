@@ -271,7 +271,10 @@ Elk and doe 3D models
 Licensed under CC-BY-4.0
 Elk model was modified by Yni.
 ---
-"
+Deer sound by soundmary
+One of the elk sounds by hyperionn
+Licensed under CC-BY 4.0
+---"
 horizontal_alignment = 1
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=148871875]

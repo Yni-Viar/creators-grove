@@ -74,8 +74,6 @@ var wandering_ready: bool = false
 ## E.g. wandering will be disabled, if npc is not visible
 var visible_on_screen: bool = false
 
-## Current dialogue
-var current_dialogue: int = 0
 ## Interval between re-calling target follow (only when they follow)
 var follow_update_timer: float = 1.0
 ## Follow target. If is valid path (BEGINNING WITH /root/ !), they will look at target and follow.
@@ -95,6 +93,12 @@ var prev_offset: PackedVector3Array = [Vector3.ONE, Vector3.ONE]
 ## A check for bugfix height only once.
 var height_bugfix_applied: bool = false
 var rng: RandomNumberGenerator = RandomNumberGenerator.new()
+
+## Elk sounds
+const elk_sounds: Array[String] = [
+	"res://Sounds/Cry/Elk/250189__hyperionn__elk-2_ccby4.ogg",
+	"res://Sounds/Cry/Elk/263489__lwdickens__elk1_cc0.ogg"
+]
 
 @onready var walk_sounds = $WalkSounds as AudioStreamPlayer3D
 # Begin Godot Demo code (MIT License)
@@ -140,9 +144,12 @@ func _physics_process(delta: float) -> void:
 			# Strange bug fix (where NPC was always had standing animation (even when moving))
 			if global_position.distance_to(_nav_agent.get_final_position()) <= 1:
 				state = State.IDLE
+				if rng.randi_range(0, 3) == 3:
+					vocalize()
 			if wandering:
 				idle = true
 			follow_target = ""
+			# Vocalize if stop walking on 1/8 cance
 		return
 	
 		
@@ -251,3 +258,13 @@ func _on_optimizator_screen_exited() -> void:
 func on_map_updated(map: RID):
 	wandering_ready = true
 	NavigationServer3D.map_changed.disconnect(on_map_updated)
+
+func vocalize() -> void:
+	match mob_res.name:
+		"Stag":
+			$InteractSound.stream = load("res://Sounds/Cry/Deer/194927__soundmary__deer_ccby4.ogg")
+			$InteractSound.play()
+		"Doe":
+			# This sound swap is by design
+			$InteractSound.stream = load(elk_sounds[rng.randi_range(0, elk_sounds.size() - 1)])
+			$InteractSound.play()

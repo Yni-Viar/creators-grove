@@ -26,5 +26,9 @@ shape = SubResource("CapsuleShape3D_xanw1")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1150462, 0)
 max_distance = 128.0
 
+[node name="InteractSound" type="AudioStreamPlayer3D" parent="." unique_id=929776983]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.0353866, 0)
+max_distance = 128.0
+
 [connection signal="screen_entered" from="Optimizator" to="." method="_on_optimizator_screen_entered"]
 [connection signal="screen_exited" from="Optimizator" to="." method="_on_optimizator_screen_exited"]
