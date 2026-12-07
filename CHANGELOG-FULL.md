@@ -1,5 +1,9 @@
 # Creator's Grove changelog
 
+## v1.0.9 (2026.12.07)
+
+- Add sounds to the deer.
+
 ## v1.0.8 (2026.12.01)
 
 - Remove the creepy statue - this is a peaceful game.
