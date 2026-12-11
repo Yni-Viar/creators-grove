@@ -10,7 +10,7 @@ permissions:
 # Parts used from Git-Xet project and is licensed under Apache License 2.0
 
 env:
-  GODOT_VERSION: 4.7.1
+  GODOT_VERSION: 4.8
   EXPORT_NAME: Grove
   PROJECT_PATH: src
 
@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -47,7 +47,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -74,7 +74,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -99,7 +99,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -124,7 +124,7 @@ jobs:
     runs-on: ubuntu-24.04  # Use 24.04 with godot 4
     timeout-minutes: 20
     container:
-      image: barichello/godot-ci:4.7.1
+      image: barichello/godot-ci:4.8
     steps:
       - name: Checkout
         uses: actions/checkout@v4

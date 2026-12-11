@@ -1,6 +1,8 @@
 # CreatorsGrove
 Creator's Grove - a cozy game to watch at your creation, your art...
 
+Made in Godot 4.8
+
 [💳Support the author financially!](https://boosty.to/yniviar)
 
 ## Requirements to play

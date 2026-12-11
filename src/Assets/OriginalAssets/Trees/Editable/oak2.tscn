@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://cpapsrx6fgjij"]
 
-[ext_resource type="Material" uid="uid://dscnoc1wefdvd" path="res://Resources/oak_bark.tres" id="1_xvg57"]
-[ext_resource type="Material" uid="uid://cam7pc17ymv8i" path="res://Resources/oak_leaves.tres" id="2_6g1ob"]
+[ext_resource type="Material" uid="uid://dscnoc1wefdvd" path="res://Assets/ThirdPartyAssets/Trees/oak_bark.tres" id="1_xvg57"]
+[ext_resource type="Material" uid="uid://cam7pc17ymv8i" path="res://Assets/ThirdPartyAssets/Trees/oak_leaves.tres" id="2_6g1ob"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_1w18o"]
 _surfaces = [{
@@ -77,8 +77,6 @@ shadow_mesh = SubResource("ArrayMesh_pgelv")
 
 [node name="Mesh" type="MeshInstance3D" parent="Tree" unique_id=273584875]
 mesh = SubResource("ArrayMesh_opjwx")
-skeleton = NodePath("")
 
 [node name="Mesh2" type="MeshInstance3D" parent="Tree" unique_id=477405580]
 mesh = SubResource("ArrayMesh_t0rp0")
-skeleton = NodePath("")

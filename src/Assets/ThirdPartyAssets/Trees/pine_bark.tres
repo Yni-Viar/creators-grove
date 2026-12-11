@@ -1,9 +1,9 @@
 [gd_resource type="StandardMaterial3D" format=3 uid="uid://c05kceqd2fqsi"]
 
-[ext_resource type="Texture2D" uid="uid://d3tm7tixdxpbr" path="res://Resources/pinebark.png" id="1_8m7nm"]
-[ext_resource type="Texture2D" uid="uid://iwp1wna0oun3" path="res://Resources/pinebark_m.png" id="2_d05fh"]
-[ext_resource type="Texture2D" uid="uid://djsi0r6wvwwj" path="res://Resources/pinebark_r.png" id="3_a6h50"]
-[ext_resource type="Texture2D" uid="uid://stp81wvl3giw" path="res://Resources/pinebark_n.png" id="4_xs07x"]
+[ext_resource type="Texture2D" uid="uid://d3tm7tixdxpbr" path="res://Assets/ThirdPartyAssets/Trees/pinebark.png" id="1_8m7nm"]
+[ext_resource type="Texture2D" uid="uid://iwp1wna0oun3" path="res://Assets/ThirdPartyAssets/Trees/pinebark_m.png" id="2_d05fh"]
+[ext_resource type="Texture2D" uid="uid://djsi0r6wvwwj" path="res://Assets/ThirdPartyAssets/Trees/pinebark_r.png" id="3_a6h50"]
+[ext_resource type="Texture2D" uid="uid://stp81wvl3giw" path="res://Assets/ThirdPartyAssets/Trees/pinebark_n.png" id="4_xs07x"]
 
 [resource]
 resource_name = "branches"

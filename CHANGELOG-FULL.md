@@ -1,5 +1,9 @@
 # Creator's Grove changelog
 
+## v1.0.10 (2026.12.11)
+
+- Upgraded to Godot 4.8
+
 ## v1.0.9 (2026.12.07)
 
 - Add sounds to the deer.

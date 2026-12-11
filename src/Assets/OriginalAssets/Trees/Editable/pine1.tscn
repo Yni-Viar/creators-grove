@@ -1,7 +1,7 @@
 [gd_scene format=4 uid="uid://sgwxmbdvk3c2"]
 
-[ext_resource type="Material" uid="uid://c05kceqd2fqsi" path="res://Assets/Third-party/Trees/pine_bark.tres" id="1_1xjuh"]
-[ext_resource type="Material" uid="uid://bwwwg7ccdp160" path="res://Assets/Third-party/Trees/pine_leaves.tres" id="5_80eom"]
+[ext_resource type="Material" uid="uid://c05kceqd2fqsi" path="res://Assets/ThirdPartyAssets/Trees/pine_bark.tres" id="1_1xjuh"]
+[ext_resource type="Material" uid="uid://bwwwg7ccdp160" path="res://Assets/ThirdPartyAssets/Trees/pine_leaves.tres" id="5_80eom"]
 
 [sub_resource type="ArrayMesh" id="ArrayMesh_uap82"]
 _surfaces = [{
