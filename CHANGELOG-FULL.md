@@ -1,5 +1,9 @@
 # Creator's Grove changelog
 
+## v1.0.11 (2026.12.16)
+
+- Added new `moonlight` outfit both for doe and stag.
+
 ## v1.0.10 (2026.12.11)
 
 - Upgraded to Godot 4.8
