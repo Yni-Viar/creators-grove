@@ -32,7 +32,7 @@ Made in Godot 4.8
 
 ## License
 
-Made by Yni Viar
+Code and most original assets - Copyright (c) Yni Viar, 2026
 Licensed under:
 - GPLv3 as a whole game
 - MIT License as the code
@@ -45,11 +45,7 @@ upon Vixie/xx art.
 (c) Yni Viar, Vixie/xx
 Licensed under CC-BY-SA 4.0
 
----
-
-Third-party components
-
----
+### Third-party components
 
 Godot Engine
 (c) Godot Engine contributors
@@ -82,3 +78,5 @@ Licensed under CC-BY-4.0
 Elk model was modified by Yni.
 
 ---
+
+The project also has CC0 assets, authors of which are saved in source code file names.
